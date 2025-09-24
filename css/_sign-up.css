@@ -1,0 +1,140 @@
+.sign-up {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sign-up__brand {
+  margin-bottom: 50px;
+}
+
+.sign-up__form {
+  border-top: solid 1.5px var(--clr-primary);
+  border-radius: 5px;
+  display: grid;
+  column-gap: 27px;
+  row-gap: 25px;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 30px;
+  box-shadow: var(--bs-extra-bold);
+}
+
+.sign-up__content {
+  position: relative;
+}
+
+.sign-up__close-eye {
+  position: absolute;
+  right: 10px;
+  top: 48px;
+  cursor: pointer;
+}
+
+.sign-up__open-eye {
+  position: absolute;
+  right: 10px;
+  top: 50px;
+  cursor: pointer;
+}
+.sign-up__open-eye1 {
+  position: absolute;
+  right: 10px;
+  top: 50px;
+  cursor: pointer;
+}
+.sign-up__close-eye1 {
+  position: absolute;
+  right: 10px;
+  top: 48px;
+  cursor: pointer;
+}
+
+.sign-up__path {
+  font-size: var(--fs-base);
+  color: var(--clr-link-active);
+  margin-bottom: 10px;
+  grid-column: 1/-1;
+}
+
+.sign-up__path a {
+  text-decoration: none;
+  color: var(--clr-link-active);
+}
+
+.sign-up__path span {
+  color: var(--clr-desc);
+  line-height: 32px;
+}
+
+.sign-up__heading {
+  grid-column: 1/-1;
+}
+
+.sign-up__title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  color: var(--clr-heading);
+  margin-bottom: 15px;
+}
+
+.sign-up__desc {
+  font-size: var(--fs-base);
+  color: var(--clr-desc);
+  margin-bottom: 40px;
+}
+
+.sign-up__label {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
+  display: block;
+  color: var(--clr-heading);
+  margin-bottom: 15px;
+}
+
+.sign-up__radio {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--clr-desc);
+  font-weight: var(--fw-bold);
+  height: 40px;
+}
+
+.sign-up__radio input {
+  width: 20px;
+  height: 20px;
+}
+
+.sign-up__input {
+  width: 280px;
+  height: 20px;
+  padding: 20px;
+  border-radius: 4px;
+  border: solid 1px var(--clr-link-unactive);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+}
+
+.sign-up__input:focus {
+  outline: solid 1px var(--clr-link-active);
+}
+
+.sign-up__button {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  color: white;
+  background-color: var(--clr-primary);
+  border-radius: 4px;
+  border: none;
+  grid-column: 1/-1;
+  padding: 15px;
+  box-shadow: var(--bs-normal-primary);
+  cursor: pointer;
+}
+
+.sign-up__footer {
+  text-align: center;
+  color: var(--clr-desc);
+  font-size: var(--fs-sm);
+}

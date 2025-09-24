@@ -1,0 +1,40 @@
+.hero {
+  display: flex;
+  width: 90%;
+}
+
+.hero__content {
+  width: 50%;
+}
+
+.hero__content-heading {
+  font-size: var(--fs-5xl);
+  letter-spacing: -4%;
+  line-height: 89px;
+  color: var(--clr-heading);
+}
+
+.hero__content-heading span {
+  color: var(--clr-primary);
+}
+
+.hero__content-subheading {
+  font-size: var(--fs-base);
+  color: var(--clr-desc);
+  line-height: 30px;
+}
+
+.hero__content-cta {
+  font-size: var(--fs-base);
+  color: white;
+  font-weight: var(--fw-bold);
+  padding: 17px 53px;
+  box-shadow: var(--bs-bold-primary);
+  border-radius: 10px;
+  background-color: var(--clr-primary);
+  border: none;
+}
+
+.hero__image-wrapper {
+  width: 50%;
+}

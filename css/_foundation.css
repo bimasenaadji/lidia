@@ -1,0 +1,62 @@
+:root {
+  /* ------------------- */
+  /* A. WARNA (COLORS)   */
+  /* ------------------- */
+
+  --clr-primary: #4475f2;
+  --clr-link-active: #4737ff;
+  --clr-link-unactive: #9a9ea6;
+  --clr-heading: #181e4b;
+  --clr-desc: #5e6282;
+  --clr-linear: linear-gradient(
+    90deg,
+    rgba(71, 55, 255, 1) 0%,
+    rgba(110, 164, 252, 1) 100%
+  );
+  --clr-placeholder: #9c9c9c;
+  --clr-border: #dedede;
+
+  /* ---------------------- */
+  /* B. TIPOGRAFI (TYPOGRAPHY) */
+  /* ---------------------- */
+
+  /* Font Family */
+  --ff-primary: "Plus Jakarta Display", sans-serif;
+
+  /* Font Weight */
+  --fw-regular: 400;
+  --fw-semibold: 500;
+  --fw-bold: 700;
+
+  /* Font Size */
+  --fs-sm: 14px;
+  --fs-base: 16px;
+  --fs-md: 18px;
+  --fs-lg: 20px;
+  --fs-xl: 24px;
+  --fs-2xl: 32px;
+  --fs-3xl: 48px;
+  --fs-4xl: 64px;
+  --fs-5xl: 72px;
+
+  /* ============================================= */
+  /* C. BOX SHADOW STYLES                  */
+  /* ============================================= */
+  --bs-extra-bold: 0px 30px 60px 0px rgba(71, 74, 87, 0.25);
+  --bs-bold-dark: 0px 15px 30px 0px rgba(0, 0, 0, 0.25);
+  --bs-bold-primary: 0px 30px 60px 0px rgba(68, 117, 242, 0.25);
+  --bs-normal-dark: 0px 15px 30px 0px rgba(0, 0, 0, 0.1);
+  --bs-normal-primary: 0px 15px 30px 0px rgba(68, 117, 242, 0.1);
+
+  /* ============================================= */
+  /* D. GLOBAL STYLES                  */
+  /* ============================================= */
+
+  body {
+    font-family: var(--ff-primary, sans-serif);
+  }
+  img {
+    max-width: 100%;
+    object-fit: cover;
+  }
+}

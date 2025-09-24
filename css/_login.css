@@ -1,0 +1,122 @@
+.login {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login__brand {
+  margin-bottom: 50px;
+}
+
+.login__form {
+  width: 100%;
+  border-top: solid 1.5px var(--clr-primary);
+  border-radius: 5px;
+  padding: 30px;
+  box-shadow: var(--bs-extra-bold);
+}
+
+.login__breadscrumbs {
+  font-size: var(--fs-base);
+  color: var(--clr-link-active);
+  margin-bottom: 20px;
+}
+
+.login__breadscrumbs a {
+  color: var(--clr-link-active);
+  text-decoration: initial;
+}
+
+.login__breadscrumbs span {
+  color: var(--clr-desc);
+}
+
+.login__header {
+  margin-bottom: 40px;
+}
+
+.login__header-title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  color: var(--clr-heading);
+  margin-bottom: 15px;
+}
+
+.login__header-desc {
+  font-size: var(--fs-base);
+  color: var(--clr-desc);
+}
+
+.login__content {
+  margin-bottom: 25px;
+}
+
+.login__label {
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
+  display: block;
+  color: var(--clr-heading);
+  margin-bottom: 15px;
+}
+
+.login__input {
+  width: 100%;
+  height: 20px;
+  padding: 20px;
+  border-radius: 4px;
+  border: solid 1px var(--clr-link-unactive);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+}
+
+.login__content {
+  position: relative;
+}
+.login__open-eye {
+  position: absolute;
+  right: 10px;
+  top: 50px;
+  cursor: pointer;
+}
+.login__close-eye {
+  position: absolute;
+  right: 10px;
+  top: 48px;
+  cursor: pointer;
+}
+
+.login__input:focus {
+  outline: solid 1px var(--clr-link-active);
+}
+
+.login__button {
+  width: 100%;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+  color: white;
+  background-color: var(--clr-primary);
+  border-radius: 4px;
+  border: none;
+  grid-column: 1/-1;
+  padding: 15px;
+  box-shadow: var(--bs-normal-primary);
+  cursor: pointer;
+}
+
+.login__footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+.login__footer-text {
+  font-size: var(--fs-sm);
+  color: var(--clr-desc);
+}
+
+.login__footer-text a {
+  color: var(--clr-primary);
+  text-decoration: initial;
+}

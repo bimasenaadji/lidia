@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@xz/fonts@1/serve/plus-jakarta-display.min.css"
+    />
+    <title>Login Page</title>
+  </head>
+  <body>
+    <main class="login">
+      <img class="login__brand" src="assets/logos/login-brand.png" alt="" />
+
+      <form class="login__form">
+        <p class="login__breadscrumbs">
+          <a href="/index.html">Home</a> / <span>Login</span>
+        </p>
+        <div class="login__header">
+          <p class="login__header-title">Login</p>
+          <p class="login__header-desc">Input your username and password.</p>
+        </div>
+        <div class="login__content">
+          <label class="login__label" for="username">Username</label>
+          <input
+            class="login__input"
+            type="text"
+            id="username"
+            placeholder="alfianchii"
+          />
+        </div>
+        <div class="login__content password-wrapper">
+          <label class="login__label" for="password">Password</label>
+          <input
+            class="login__input"
+            type="password"
+            id="password"
+            placeholder="e.g. 4kuBu7uhM3dk1t"
+          />
+          <img
+            class="login__close-eye"
+            src="assets/icons/close-eye.svg"
+            alt=""
+          />
+          <img class="login__open-eye" src="assets/icons/open-eye.svg" alt="" />
+        </div>
+        <button class="login__button" type="button">Login</button>
+      </form>
+    </main>
+    <footer class="login__footer">
+      <p class="login__footer-text">
+        Don’t have an account? <a href="/sign-up.html">Create one!</a>
+      </p>
+      <p class="login__footer-text">© 2024 Lidia. All rights reserved.</p>
+    </footer>
+  </body>
+  <script type="module" src="js/main.js"></script>
+</html>

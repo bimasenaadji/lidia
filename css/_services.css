@@ -1,0 +1,48 @@
+.services {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+}
+
+.services__title h4 {
+  font-size: var(--fs-md);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--clr-primary);
+}
+
+.services__title h2 {
+  font-size: var(--fs-3xl);
+}
+
+.service__card {
+  display: flex;
+  justify-content: space-between;
+}
+
+.service__card img {
+  box-shadow: var(--bs-extra-bold);
+  max-width: 550px;
+}
+
+.service__description {
+  max-width: 450px;
+}
+
+.service__description-title {
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-md);
+  margin-bottom: 40px;
+}
+
+.service__description-title span {
+  color: var(--clr-primary);
+}
+
+.service__description-content {
+  font-size: var(--fs-base);
+  letter-spacing: 1px;
+  color: var(--clr-desc);
+  margin-bottom: 15px;
+  line-height: 30px;
+}

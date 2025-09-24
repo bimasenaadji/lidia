@@ -1,0 +1,20 @@
+/* 1. Import fondasi dan reset */
+@import url("_foundation.css");
+@import url("_reset.css");
+
+/* 2. Import component murni */
+@import url("_header.css");
+@import url("_hero.css");
+@import url("_features.css");
+@import url("_services.css");
+@import url("_reviews.css");
+@import url("_location.css");
+@import url("_footer.css");
+@import url("_login.css");
+@import url("_sign-up.css");
+
+/* 3. Import aturan layout */
+@import url("_layout.css");
+
+/* 4. Import animasi */
+@import url("_animations.css");

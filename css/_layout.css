@@ -1,0 +1,111 @@
+.header {
+  margin: 70px auto 0 auto;
+}
+
+.hero {
+  margin: 54px auto 200px auto;
+}
+.hero__content-subheading {
+  margin-top: 30px;
+  margin-bottom: 34px;
+}
+
+.hero__image-wrapper-cover .content1 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 1;
+  width: 720px;
+}
+
+.hero__image-wrapper-cover .content2 {
+  position: absolute;
+  top: -40px;
+  right: 0;
+  width: 720px;
+}
+
+.header__auth {
+  z-index: 2;
+}
+
+.hero__image-wrapper-content .content1 {
+  position: absolute;
+  top: 300px;
+  left: 600px;
+  z-index: 9;
+}
+.hero__image-wrapper-content .content2 {
+  position: absolute;
+  top: 90px;
+  left: 850px;
+  z-index: 9;
+}
+.hero__image-wrapper-content .content3 {
+  position: absolute;
+  top: 450px;
+  left: 900px;
+  z-index: 9;
+}
+.hero__image-wrapper-content .content4 {
+  position: absolute;
+  top: 250px;
+  left: 1050px;
+  z-index: 9;
+}
+
+.features {
+  margin: 170px auto 200px auto;
+}
+
+.features__title {
+  margin-bottom: 90px;
+}
+
+.services {
+  margin: 0 auto 110px auto;
+}
+
+.services__title {
+  margin-bottom: 90px;
+}
+
+.service__card {
+  margin-bottom: 140px;
+}
+
+.reviews {
+  margin: 0 auto 200px auto;
+}
+
+.reviews__title {
+  margin-bottom: 90px;
+}
+
+.location {
+  margin: 0 auto 240px auto;
+}
+
+.location__title {
+  margin-bottom: 90px;
+}
+
+.sign-up {
+  margin: 70px auto 50px auto;
+}
+
+.sign-up {
+  margin-bottom: 50px;
+}
+
+.sign-up__footer {
+  margin-bottom: 50px;
+}
+
+.login {
+  margin: 70px auto 50px auto;
+}
+
+.login__footer {
+  margin-bottom: 50px;
+}

@@ -1,0 +1,50 @@
+.reviews {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+}
+
+.reviews__title h4 {
+  font-size: var(--fs-md);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--clr-primary);
+}
+
+.reviews__title h2 {
+  font-size: var(--fs-3xl);
+}
+
+.reviews__list {
+  display: flex;
+  justify-content: space-between;
+}
+
+.reviews__item {
+  max-width: 340px;
+  padding: 50px;
+  border: solid var(--clr-border) 1px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: var(--bs-extra-bold);
+}
+
+.reviews__desc {
+  font-size: var(--fs-base);
+  line-height: 30px;
+  color: var(--clr-desc);
+  margin-top: 30px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.reviews__name {
+  font-size: var(--fs-base);
+  color: var(--clr-primary);
+  margin-bottom: 15px;
+}
+
+.reviews__role {
+  font-size: var(--fs-base);
+}

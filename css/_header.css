@@ -1,0 +1,49 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+}
+
+.header__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.header__auth a {
+  color: initial;
+  text-decoration: initial;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  margin-left: 113px;
+}
+
+.nav__links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  justify-items: start;
+}
+
+.nav__link {
+  text-decoration: none;
+  color: var(--clr-link-unactive);
+}
+
+.nav__link:hover {
+  color: var(--clr-link-active);
+}
+
+.header__auth {
+  color: var(--clr-heading);
+  background-color: white;
+  border: none;
+  padding: 10px 45px;
+  font-size: var(--fs-base);
+  font-weight: var(--fw-bold);
+  border-radius: 10px;
+  cursor: pointer;
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@xz/fonts@1/serve/plus-jakarta-display.min.css"
+    />
+    <title>Sign-up Page</title>
+  </head>
+  <body>
+    <main class="sign-up">
+      <img class="sign-up__brand" src="assets/logos/login-brand.png" alt="" />
+      <form class="sign-up__form">
+        <p class="sign-up__path">
+          <a href="/index.html">Home</a> / <span>Sign Up</span>
+        </p>
+        <div class="sign-up__heading">
+          <p class="sign-up__title">Sign Up</p>
+          <p class="sign-up__desc">
+            Register yourself to do something on Lidia.
+          </p>
+        </div>
+
+        <div class="sign-up__content">
+          <label class="sign-up__label" for="fullName">Full Name</label>
+          <input
+            id="fullName"
+            class="sign-up__input"
+            type="text"
+            placeholder="Muhammad Alvian"
+          />
+        </div>
+        <div class="sign-up__content">
+          <label class="sign-up__label" for="nik">NIK</label>
+          <input
+            id="nik"
+            class="sign-up__input"
+            type="number"
+            placeholder="e.g 123456789"
+          />
+        </div>
+        <div class="sign-up__content">
+          <label class="sign-up__label" for="username">Username </label>
+          <input
+            id="username"
+            class="sign-up__input"
+            type="text"
+            placeholder="e.g. alfianchii"
+          />
+        </div>
+        <div class="sign-up__content">
+          <label class="sign-up__label" for="email">Email</label>
+          <input
+            id="email"
+            class="sign-up__input"
+            type="email"
+            placeholder="e.g. alfian.ganteng@gmail.com"
+          />
+        </div>
+        <div class="sign-up__content">
+          <label class="sign-up__label" for="phone">Phone</label>
+          <input
+            id="phone"
+            class="sign-up__input"
+            type="tel"
+            placeholder="e.g. 082384763478"
+          />
+        </div>
+        <div
+          class="sign-up__content date-input-wrapper custom-date-input"
+          data-placeholder="05/23/2000"
+        >
+          <label class="sign-up__label" for="born">Born</label>
+          <input
+            id="born"
+            class="sign-up__input custom-date-input"
+            type="date"
+          />
+        </div>
+        <div class="sign-up__content">
+          <label class="sign-up__label" for="address">Address</label>
+          <input
+            id="address"
+            class="sign-up__input"
+            type="text"
+            placeholder="e.g. JL. Free Fire Factory, No. 1, Kla Only"
+          />
+        </div>
+        <div class="sign-up__content">
+          <label class="sign-up__label" for="gender">Gender</label>
+          <div class="sign-up__radio">
+            <input type="radio" id="male" name="gender" checked />
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" />
+            <label for="female">Female</label>
+          </div>
+        </div>
+        <div class="sign-up__content password-wrapper">
+          <label class="sign-up__label" for="password">Password</label>
+          <input
+            id="password"
+            class="sign-up__input"
+            type="password"
+            placeholder="e.g. 4kuBu7uhM3dk1t"
+          />
+          <img
+            class="sign-up__close-eye login__close-eye"
+            src="assets/icons/close-eye.svg"
+            alt=""
+          />
+          <img
+            class="sign-up__open-eye login__open-eye"
+            src="assets/icons/open-eye.svg"
+            alt=""
+          />
+        </div>
+        <div class="sign-up__content password-wrapper">
+          <label class="sign-up__label" for="confirmPassword"
+            >Confirm Password</label
+          >
+          <input
+            id="confirmPassword"
+            class="sign-up__input"
+            type="password"
+            placeholder="e.g. 4kuBu7uhM3dk1t"
+          /><img
+            class="sign-up__close-eye login__close-eye"
+            src="assets/icons/close-eye.svg"
+            alt=""
+          />
+          <img
+            class="sign-up__open-eye login__open-eye"
+            src="assets/icons/open-eye.svg"
+            alt=""
+          />
+        </div>
+        <button class="sign-up__button" type="button">Sign-up</button>
+      </form>
+    </main>
+    <footer class="sign-up__footer">© 2024 Lidia. All rights reserved.</footer>
+  </body>
+  <script type="module" src="js/main.js"></script>
+</html>
